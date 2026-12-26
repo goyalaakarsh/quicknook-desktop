@@ -1,0 +1,6 @@
+{
+  "name": "QuickNook",
+  "description": "Ultra-fast, minimal local-first notepad and checklist workspace inspired by Notesnook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
