@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { invoke } from '@tauri-apps/api/core';
 import { AnimatePresence, motion } from 'motion/react';
 import {
   X,
@@ -576,9 +577,11 @@ export default function SettingsModal({
                 QuickNook v1.0.0 · Built by{' '}
                 <a
                   href="https://aakarshgoyal.in"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-zinc-700 dark:text-zinc-200 underline decoration-zinc-400/60 underline-offset-2 hover:text-zinc-950 dark:hover:text-white"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    invoke('open_url', { url: 'https://aakarshgoyal.in' }).catch(() => {});
+                  }}
+                  className="cursor-pointer text-zinc-700 dark:text-zinc-200 underline decoration-zinc-400/60 underline-offset-2 hover:text-zinc-950 dark:hover:text-white"
                 >
                   Aakarsh Goyal
                 </a>
