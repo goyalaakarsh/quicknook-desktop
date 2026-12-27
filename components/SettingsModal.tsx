@@ -572,6 +572,18 @@ export default function SettingsModal({
                 <span>Reset to defaults</span>
               </button>
 
+              <span className="text-[11px] text-zinc-500 dark:text-zinc-400">
+                QuickNook v1.0.0 · Built by{' '}
+                <a
+                  href="https://aakarshgoyal.in"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-zinc-700 dark:text-zinc-200 underline decoration-zinc-400/60 underline-offset-2 hover:text-zinc-950 dark:hover:text-white"
+                >
+                  Aakarsh Goyal
+                </a>
+              </span>
+
               <button
                 type="button"
                 onClick={onClose}
